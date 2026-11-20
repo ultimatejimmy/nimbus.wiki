@@ -1,0 +1,85 @@
+# KOReader Plugin (`nimbus.koplugin`)
+
+`nimbus.koplugin` brings a native monochrome e-ink Cloud Library browser, automatic Reading Sync, highlight/note sync, reading statistics sync, and an optional Home Screen replacement to KOReader.
+
+---
+
+## Installation
+
+### Option A: KOReader Storefront
+If you use KOReader's Storefront plugin, install **Nimbus Cloud** directly from the Storefront catalog.
+
+### Option B: Manual Release Install
+1. Download `nimbus.koplugin.zip` from [GitHub Releases](https://github.com/ultimatejimmy/nimbus/releases).
+2. Extract the archive so that the `nimbus.koplugin` folder sits inside your device's `koreader/plugins/` directory (e.g., `koreader/plugins/nimbus.koplugin/main.lua`).
+3. Restart KOReader.
+
+---
+
+## Cloud Library Browser
+
+Open **Nimbus** from KOReader's top menu (or set it as your Home Screen):
+
+- **Tabs (`On Device` / `Cloud`)**: Switch between books stored locally on your e-reader and books in your `/Nimbus/Books/` cloud library.
+- **Views (`Cover Grid` / `List`)**: Toggle between cover thumbnails and a compact metadata list.
+- **Search & Filters**: Search directly from the header bar and filter by status (`All`, downloaded, cloud-only, etc.).
+- **Book Actions**: Tap any book to view its Book Card — download from cloud, open in reader, upload a local book, link a local file to a cloud entry, or soft-delete from cloud.
+- **Auto-Download New Books (`auto_download_new_books`)**: Automatically download newly discovered cloud books to your `download_dir` during sync.
+
+---
+
+## Home Screen Mode
+
+Enable **Use as Home Screen** (`use_as_home_screen`) in Nimbus Settings to launch directly into your Nimbus Library when KOReader starts:
+
+- Displays a clean, neutral library header with `[☰]` to access KOReader's native top menu.
+- Keeps your local and cloud books unified in one distraction-free landing view.
+
+---
+
+## Reading Sync, Highlights & Statistics
+
+### Automatic Background Sync
+- **On Book Open (`auto_sync_open`)**: Pulls the latest merged progress and highlights for the book. If **Auto-Jump to Latest Page** (`whispersync_auto_jump`) is enabled and another device is ahead, KOReader jumps to that position.
+- **On Book Close / Suspend (`auto_sync_close`)**: Pushes your updated reading position, highlights/notes (`sync_highlights`), and reading session.
+- **Non-Intrusive Errors**: Background hooks never interrupt your reading with blocking error popups; network issues are logged to KOReader's `crash.log`.
+
+### Reading Statistics (`statistics.sqlite3`)
+- **Export (`sync_stats`)**: Reads your KOReader `statistics.sqlite3` sessions and pushes monthly shards to `_sync/devices/<device_slug>/sessions/YYYY-MM.json`.
+- **Import (`import_remote_stats`)**: Opt-in setting to merge reading sessions from other devices (such as the Web App or another e-reader) back into KOReader.
+
+---
+
+## Localization
+
+`nimbus.koplugin` ships with **19 translations** in `languages/*.po`:
+`ar`, `de`, `en`, `es`, `fr`, `hu`, `id`, `it`, `ja`, `ko`, `nl`, `pl`, `pt_br`, `ru`, `sk`, `sr`, `tr`, `uk`, `zh_CN`.
+
+---
+
+## Settings & Local Paths Reference
+
+| Setting Key | Default | Description |
+| :--- | :--- | :--- |
+| `provider` | `none` | Active cloud backend (`gdrive`, `onedrive`, `dropbox`, `webdav`) |
+| `remote_root` | `Nimbus` | Root folder name in cloud storage |
+| `auto_sync_open` | `true` | Pull progress & highlights when opening a book |
+| `auto_sync_close` | `true` | Push progress & highlights when closing/suspending |
+| `whispersync_auto_jump` | `true` | Auto-Jump to Latest Page when opening a book |
+| `sync_highlights` | `true` | Sync highlights and notes |
+| `sync_stats` | `true` | Export `statistics.sqlite3` reading sessions |
+| `import_remote_stats` | `false` | Merge remote device sessions into local stats |
+| `use_as_home_screen` | `false` | Replace KOReader's default startup screen with Nimbus Library |
+| `auto_download_new_books` | `true` | Download new cloud books automatically during sync |
+
+**Local Storage Paths** (under KOReader's data directory):
+- Settings & OAuth tokens: `settings/nimbus/`
+- Cover cache: `cache/nimbus/covers/`
+- Default cloud downloads: `nimbus_books/`
+
+---
+
+## Related Guides
+
+- **Bridging with CrossPoint / Readest / Stock KOSync?** See [[KOSync & Sink Bridge|KOSync-Bridge]].
+- **Importing from `backup.koplugin`?** See [[Migration & Backup Import|Migration-and-Backup-Import]].
