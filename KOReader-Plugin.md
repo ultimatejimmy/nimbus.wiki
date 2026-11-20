@@ -40,7 +40,7 @@ Enable **Use as Home Screen** (`use_as_home_screen`) in Nimbus Settings to launc
 ## Reading Sync, Highlights & Statistics
 
 ### Automatic Background Sync
-- **On Book Open (`auto_sync_open`)**: Pulls the latest merged progress and highlights for the book. If **Auto-Jump to Latest Page** (`whispersync_auto_jump`) is enabled and another device is ahead, KOReader jumps to that position.
+- **On Book Open (`auto_sync_open`)**: Pulls the latest merged progress and highlights for the book. If **Auto-Jump to Latest Page** is enabled and another device is ahead, KOReader jumps to that position.
 - **On Book Close / Suspend (`auto_sync_close`)**: Pushes your updated reading position, highlights/notes (`sync_highlights`), and reading session.
 - **Non-Intrusive Errors**: Background hooks never interrupt your reading with blocking error popups; network issues are logged to KOReader's `crash.log`.
 
@@ -65,7 +65,7 @@ Enable **Use as Home Screen** (`use_as_home_screen`) in Nimbus Settings to launc
 | `remote_root` | `Nimbus` | Root folder name in cloud storage |
 | `auto_sync_open` | `true` | Pull progress & highlights when opening a book |
 | `auto_sync_close` | `true` | Push progress & highlights when closing/suspending |
-| `whispersync_auto_jump` | `true` | Auto-Jump to Latest Page when opening a book |
+| **Auto-Jump to Latest Page** | `true` | Automatically jump to the newest reading position when opening a book |
 | `sync_highlights` | `true` | Sync highlights and notes |
 | `sync_stats` | `true` | Export `statistics.sqlite3` reading sessions |
 | `import_remote_stats` | `false` | Merge remote device sessions into local stats |
