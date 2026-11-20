@@ -15,23 +15,24 @@ The **Nimbus Calibre Companion Plugin** connects your desktop Calibre library di
 
 ## Connecting Cloud Accounts
 
-Open **Nimbus → Configure Nimbus Cloud** (from the main toolbar or Preferences → Plugins):
+Open **Nimbus → Manage Nimbus Cloud accounts…** (from the main toolbar or Preferences → Plugins):
 
-- **Add Account**: Choose **Google Drive**, **OneDrive**, **Dropbox**, or **WebDAV**, give the account a friendly name (e.g., `Personal` or `Work`), and set the remote root (default: `Nimbus`).
-- **OAuth Login**: Click sign-in to open your browser with the Device Code pre-copied to your clipboard.
-- **Default Account**: Select which account is used by default for **Pull Sync** and single-click pushes.
-- **Multi-Account Support**: Add multiple cloud accounts, assign per-account Calibre tags, and track each cloud separately using `nimbus:<book_id>` (or `nimbus_<slug>:<book_id>`) identifiers.
+- **Add Account**: Choose **Google Drive**, **OneDrive**, **Dropbox**, or **WebDAV**, give the account a friendly name (e.g., `Jimmy`, `Emma`, `Leo`), and set the **Remote Root Folder** (default: `Nimbus`).
+- **Reuse Login Across Multiple Folders (Same Cloud Provider)**: If you already have an account signed in, you can select **Reuse login from `<Account>`** under **Cloud Login** and point the new account to a different folder (e.g., `Nimbus-Emma` or `Nimbus/Emma`). No second OAuth login is needed!
+- **OAuth Login**: Click **Sign In with Browser** to open your browser with the Device Code pre-copied to your clipboard (plus a **Copy Code** button if needed).
+- **Default Account (`★ Default`)**: Select an account and click **Set as Default** — used for the primary toolbar button and **Sync Progress & Highlights**.
+- **Multi-Account Support**: Add multiple cloud accounts (even on the same provider), assign per-account **Tag on Send** tags, and track each cloud separately using `nimbus:<book_id>` or `nimbus_<slug>:<book_id>` identifiers.
 
-For full multi-account and custom column setup, see [[Calibre Custom Columns|Calibre-Custom-Columns]].
+For full multi-account, shared-login, and custom column setup, see [[Calibre Custom Columns|Calibre-Custom-Columns]].
 
 ---
 
 ## Pushing Books to Nimbus Cloud
 
 You can push selected books from Calibre via:
-- **Toolbar Icon**: `Nimbus` menu → **Push selected books to Nimbus Cloud**
-- **Context Menu**: Right-click books (`integrate_context_menu`)
-- **Connect / Share Menu**: Integrated under Calibre's **Connect/share** menu (`integrate_connect_share`)
+- **Toolbar Button**: Click **Send to Nimbus (`<Default>`)** to push to your default account, or click the dropdown arrow → **Send to account** to pick any account (or **Select accounts…** to push to multiple clouds at once).
+- **Context Menu**: Right-click books → **Nimbus Cloud** (`integrate_context_menu`).
+- **Connect / Share Menu**: Integrated under Calibre's **Connect/share** menu (`integrate_connect_share`).
 
 ### How Pushing Works
 - **Background Jobs**: Uploads run asynchronously via Calibre's `ThreadedJob` worker so the UI stays responsive.

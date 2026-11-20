@@ -62,5 +62,6 @@ WebDAV lets you use your own NAS or third-party WebDAV provider without OAuth.
 
 By default, every client stores Nimbus data under `/Nimbus` (or `Nimbus` relative to your WebDAV base URL).
 
-- You can customize `remote_root` in any client's settings (for example, to keep separate work and personal libraries, or to match an existing folder).
+- You can customize `remote_root` in any client's settings (for example, `Nimbus-Emma` or `Nimbus/Emma` to keep separate family, work, and personal libraries on the same cloud drive).
+- In **Calibre**, you can add multiple accounts that **reuse the same cloud login** while pointing to different remote root folders. See [[Calibre Custom Columns|Calibre-Custom-Columns]] for details.
 - **Rule of thumb**: Every client that should sync together must use the **exact same `remote_root`** string.

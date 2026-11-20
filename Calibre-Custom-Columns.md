@@ -31,14 +31,27 @@ All 5 custom columns are optional — configure only the ones you want in **Nimb
 
 ## Multi-Account Workflows
 
-If you manage separate libraries (for example, **Personal Google Drive** + **Work OneDrive**, or **Family WebDAV**):
+Calibre supports managing **multiple Nimbus Cloud accounts** — either across different cloud providers (e.g., **Personal Google Drive** + **Work OneDrive**) or **multiple folders under the same cloud login** (e.g., family members sharing one Google Drive or WebDAV account).
 
-1. Open **Nimbus → Configure Nimbus Cloud → Accounts → Add Account**.
-2. Each account stores:
-   - **Account Name** (e.g., `Personal`, `Kindle-Kids`)
-   - **Provider & Credentials** (GDrive / OneDrive / Dropbox / WebDAV)
-   - **Remote Root** (default: `Nimbus`)
-   - **Per-Account Tag** (`tag`): Optional Calibre tag automatically applied to books pushed to this account.
-   - **Identifier Key** (`identifier_key`): Automatically assigned (`nimbus` for the first account, `nimbus_<slug>` for additional accounts).
-3. **Pushing to Specific Accounts**: When pushing books with multiple accounts configured, Nimbus lets you choose which account(s) to upload to and stamps each account's `identifier_key:<book_id>` onto the Calibre book.
-4. **Default Account**: The account marked as **Default** is used for **Pull Sync** and quick actions.
+### Option A: Separate Cloud Logins
+1. Open **Nimbus → Manage Nimbus Cloud accounts… → Add Account…**.
+2. Leave **Cloud Login** set to **Sign in with separate credentials**, pick the provider, set **Remote Root Folder**, and sign in.
+
+### Option B: Multiple Folders Under One Cloud Login (Shared Login)
+Great for family profiles (e.g., `Jimmy`, `Emma`, `Leo`) sharing a single Google Drive, OneDrive, Dropbox, or WebDAV account:
+1. Create and sign in to your first account (e.g., `Jimmy` → `Nimbus`).
+2. Click **Add Account…** again.
+3. In **Cloud Login**, choose **Reuse login from `Jimmy (...)`**.
+4. Give the account a name (e.g., `Emma`) and enter a **distinct Remote Root Folder** (e.g., `Nimbus-Emma` or `Nimbus/Emma`).
+
+> [!WARNING]
+> **Folder Collision Guard**: Nimbus automatically warns you if two accounts share the same cloud login and the same normalized folder path, preventing their `_sync/catalog.json` files from overwriting each other.
+
+> [!NOTE]
+> **Safe Account Removal**: If you remove a parent account whose login is shared by other accounts, Nimbus automatically promotes the first dependent account to own the credentials and re-links the others.
+
+### Per-Account Tags, Identifiers & Multi-Send
+- **Tag on Send (Optional)**: Automatically adds a Calibre tag (e.g., `Nimbus: Emma`) whenever books are pushed to that account.
+- **Calibre Identifier Key**: Automatically generated per account (`nimbus` for the first account, `nimbus_<slug>` for additional accounts). You can filter your library in Calibre's search bar with `identifiers:<key>:true` (e.g., `identifiers:nimbus_emma:true`).
+- **Send to Multiple Accounts at Once**: Under **Send to account → Select accounts…**, check multiple accounts to upload the selected books to all of them in a single background job.
+- **Default Account (`★ Default`)**: The account marked as **★ Default** is used for the primary toolbar button and **Sync Progress & Highlights**.
