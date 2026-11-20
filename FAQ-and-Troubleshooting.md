@@ -4,8 +4,16 @@
 
 ## General & Privacy
 
-### Does Nimbus store my books or reading data on any Nimbus server?
-**No.** Nimbus has zero backend servers. All clients (KOReader, Calibre, and the Web PWA) communicate directly with your chosen cloud storage (**Google Drive**, **OneDrive**, **Dropbox**, or **WebDAV**) using credentials stored locally on your device.
+### Does Nimbus store my books, logins, or reading data on any Nimbus server?
+**No.** Nimbus has zero backend, relay, or telemetry servers. All clients (KOReader, Calibre, and the Web PWA) communicate directly with your chosen cloud storage (**Google Drive**, **OneDrive**, **Dropbox**, or **WebDAV**).
+
+### Where are my cloud logins and tokens stored?
+Your OAuth tokens and WebDAV credentials are saved **only locally** on each device—they are never sent to any Nimbus server and are never uploaded into your `/Nimbus` cloud folder:
+- **KOReader**: `settings/nimbus/oauth.lua` and `settings/nimbus/creds.lua` inside KOReader's data directory.
+- **Calibre**: Calibre's local plugin configuration (`plugins/nimbus_calibre`).
+- **Web App (PWA)**: Your browser's `localStorage` (`nimbus_web_config_v1`), with books and covers cached locally in `IndexedDB`.
+
+On **Google Drive**, Nimbus also requests only the minimal `drive.file` OAuth scope, meaning it can only see the `/Nimbus` folder and files it creates or opens.
 
 ### Can I use a custom cloud folder name instead of `/Nimbus`?
 Yes. Change **Remote Root** (`remote_root`) in your client settings. Just make sure every device and client you want to sync together uses the **exact same folder name**.

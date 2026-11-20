@@ -2,6 +2,9 @@
 
 Nimbus supports four cloud storage backends with full feature parity across KOReader, Calibre, and the Web App. No Nimbus servers ever sit between your device and your cloud storage.
 
+> [!NOTE]
+> **Privacy & Local-Only Logins**: Your OAuth tokens and WebDAV credentials are stored **only locally** on your device (KOReader `settings/nimbus/`, Calibre's local plugin config, or browser `localStorage` in the Web App). They are never sent to any Nimbus server and are never written to your cloud sync folder.
+
 ---
 
 ## Provider Comparison
