@@ -1,28 +1,20 @@
 # FAQ & Troubleshooting
 
-Quick answers to common questions and fixes for sync, authentication, and client issues.
-
-**Sections:** [General & Privacy](#general--privacy) · [Cloud & Authentication](#cloud--authentication) · [Books & Syncing](#books--syncing)
-
-<br>
+Click any question below to expand the answer.
 
 ---
 
 ## General & Privacy
 
-<details open>
+<details>
 <summary><strong>Does Nimbus store my books, logins, or reading data on any Nimbus server?</strong></summary>
-<br>
 
 **No.** Nimbus has zero backend, relay, or telemetry servers. Every client (KOReader, Calibre, and the Web PWA) connects directly to your chosen cloud storage (**Google Drive**, **OneDrive**, **Dropbox**, or **WebDAV**).
 
 </details>
 
-<br>
-
-<details open>
+<details>
 <summary><strong>Where are my cloud logins and tokens stored?</strong></summary>
-<br>
 
 All OAuth tokens and WebDAV credentials are stored **locally on each device**. They are never sent to a Nimbus server and are never uploaded to your `/Nimbus` cloud folder.
 
@@ -37,25 +29,19 @@ All OAuth tokens and WebDAV credentials are stored **locally on each device**. T
 
 </details>
 
-<br>
-
-<details open>
+<details>
 <summary><strong>Can I use a custom cloud folder name instead of <code>/Nimbus</code>?</strong></summary>
-<br>
 
 **Yes.** Change **Remote Root** (`remote_root`) in your client settings. Just make sure every device and client you want to sync together uses the **exact same folder name**.
 
 </details>
 
-<br>
-
 ---
 
 ## Cloud & Authentication
 
-<details open>
+<details>
 <summary><strong>WebDAV fails to connect in the Web App (CORS error)</strong></summary>
-<br>
 
 **Cause:** Browsers block cross-origin `fetch()` requests unless your WebDAV server explicitly allows requests from the Web App's origin.
 
@@ -75,11 +61,8 @@ Enter a **CORS Proxy URL** in the Web App's WebDAV connection modal.
 
 </details>
 
-<br>
-
-<details open>
+<details>
 <summary><strong>OAuth authorization expired or fails to refresh</strong></summary>
-<br>
 
 Nimbus refreshes OAuth tokens automatically using your saved refresh token. If you revoked app access or changed your cloud account password, reconnect your client:
 
@@ -91,15 +74,12 @@ Nimbus refreshes OAuth tokens automatically using your saved refresh token. If y
 
 </details>
 
-<br>
-
 ---
 
 ## Books & Syncing
 
-<details open>
+<details>
 <summary><strong>Why did a book appear as a duplicate instead of linking?</strong></summary>
-<br>
 
 **Cause:** Nimbus links books automatically when `hashes.partial_md5` or `hashes.sha256` matches. Reconverting an EPUB in Calibre (for example, embedding new metadata, covers, or CSS) changes the file's hash.
 
@@ -109,11 +89,8 @@ Nimbus refreshes OAuth tokens automatically using your saved refresh token. If y
 
 </details>
 
-<br>
-
-<details open>
+<details>
 <summary><strong>Auto-sync on KOReader didn't show an error, but my progress didn't update</strong></summary>
-<br>
 
 **Cause:** By design, KOReader's background sync hooks (`onReaderReady`, `onCloseDocument`, `onSuspend`) never interrupt reading with blocking error popups.
 
@@ -123,11 +100,8 @@ Nimbus refreshes OAuth tokens automatically using your saved refresh token. If y
 
 </details>
 
-<br>
-
-<details open>
+<details>
 <summary><strong>Calibre custom columns aren't updating after Pull Sync</strong></summary>
-<br>
 
 Check these three settings in order:
 
