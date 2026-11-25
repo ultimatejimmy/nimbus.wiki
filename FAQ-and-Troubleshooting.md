@@ -24,8 +24,7 @@ All OAuth tokens and WebDAV credentials are stored **locally on each device**. T
 | **Calibre** | Local Calibre plugin config (`plugins/nimbus_calibre`) |
 | **Web App (PWA)** | Browser `localStorage` (`nimbus_web_config_v1`); books & covers cached in `IndexedDB` |
 
-> [!NOTE]
-> On **Google Drive**, Nimbus requests only the minimal `drive.file` OAuth scope, so it can only access the `/Nimbus` folder and files it creates or opens.
+> **Note:** On **Google Drive**, Nimbus requests only the minimal `drive.file` OAuth scope, so it can only access the `/Nimbus` folder and files it creates or opens.
 
 </details>
 
@@ -56,8 +55,7 @@ Access-Control-Allow-Headers: Authorization, Depth, Content-Type
 **Option 2 — Use a CORS proxy:**
 Enter a **CORS Proxy URL** in the Web App's WebDAV connection modal.
 
-> [!TIP]
-> KOReader and Calibre are native apps and do **not** require CORS headers.
+> **Tip:** KOReader and Calibre are native apps and do **not** require CORS headers.
 
 </details>
 
