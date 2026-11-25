@@ -4,9 +4,19 @@
 
 Instead of running a VPS, database, or third-party sync server, Nimbus uses your own cloud storage (**Google Drive**, **Microsoft OneDrive**, **Dropbox**, or **WebDAV**) as the single source of truth for your books, covers, reading progress, highlights, notes, and reading statistics.
 
-| Web App (PWA) | KOReader Plugin (E-Ink) | Calibre Plugin (Desktop) |
-| :---: | :---: | :---: |
-| ![Web App Cloud Library](images/web-library-dark.png) | <img src="images/koreader-library-grid.png" alt="KOReader Cloud Library" width="220" /> | ![Calibre Plugin Configuration](images/calibre-config.png) |
+### Web App (PWA)
+
+![Web App Cloud Library](images/web-library-dark.png)
+
+### KOReader Plugin (E-Ink)
+
+<p align="center">
+  <img src="images/koreader-library-grid.png" alt="KOReader Cloud Library" width="420" />
+</p>
+
+### Calibre Plugin (Desktop)
+
+![Calibre Plugin Configuration](images/calibre-config.png)
 
 ---
 
