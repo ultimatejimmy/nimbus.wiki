@@ -25,6 +25,10 @@ Open **Nimbus → Manage Nimbus Cloud accounts…** (from the main toolbar or Pr
 
 For full multi-account, shared-login, and custom column setup, see [[Calibre Custom Columns|Calibre-Custom-Columns]].
 
+| Multi-Account & Custom Columns | Shared Login & Folder Templates |
+| :---: | :---: |
+| ![Nimbus Cloud Configuration](images/calibre-config.png) | ![Edit Nimbus Cloud Account](images/calibre-account.png) |
+
 ---
 
 ## Pushing Books to Nimbus Cloud

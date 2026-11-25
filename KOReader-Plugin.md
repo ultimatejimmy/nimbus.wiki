@@ -18,6 +18,10 @@ If you use KOReader's Storefront plugin, install **Nimbus Cloud** directly from 
 
 ## Cloud Library Browser
 
+| Cloud Library & Home Screen | Book Details & Actions |
+| :---: | :---: |
+| <img src="images/koreader-library-grid.png" alt="KOReader Cloud Library" width="320" /> | <img src="images/koreader-book-card.png" alt="KOReader Book Details" width="320" /> |
+
 Open **Nimbus** from KOReader's top menu (or set it as your Home Screen):
 
 - **Tabs (`On Device` / `Cloud`)**: Switch between books stored locally on your e-reader and books in your `/Nimbus/Books/` cloud library.
@@ -58,6 +62,8 @@ Enable **Use as Home Screen** (`use_as_home_screen`) in Nimbus Settings to launc
 ---
 
 ## Settings & Local Paths Reference
+
+<img src="images/koreader-settings.png" alt="KOReader Nimbus Settings" width="340" />
 
 | Setting Key | Default | Description |
 | :--- | :--- | :--- |

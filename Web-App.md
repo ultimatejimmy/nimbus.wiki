@@ -4,6 +4,8 @@ The **Nimbus Web App** (`nimbus-web`) is a serverless React + TypeScript Progres
 
 **Live URL:** [https://ultimatejimmy.github.io/nimbus/](https://ultimatejimmy.github.io/nimbus/)
 
+![Nimbus Web App — Cloud Library](images/web-library-dark.png)
+
 ---
 
 ## Installing as a PWA
@@ -20,9 +22,13 @@ Click **Connect Cloud** (or open the **Settings** tab):
 - **Google Drive / OneDrive / Dropbox**: Uses the OAuth Device Code flow. Nimbus copies the user code to your clipboard and opens the authorization tab; once approved, it connects automatically.
 - **WebDAV**: Enter your WebDAV URL, username, password, and an optional **CORS Proxy** URL if your server does not allow browser `fetch()` requests from `ultimatejimmy.github.io`.
 
+![Settings & Connected Devices](images/web-settings.png)
+
 ---
 
 ## Built-in Reader & Offline Mode
+
+![Built-in EPUB Reader](images/web-reader.png)
 
 ### Supported Engines
 - **EPUB / Reflowable**: Powered by `foliate-js` with pagination, TOC navigation, theme support (Light/Dark), and CFI-based position tracking.
@@ -43,9 +49,13 @@ Open the **Highlights** tab to browse all active highlights and notes across you
   - **YAML Frontmatter**: `title`, `authors`, `series`, `tags`, `nimbus_id`, and `exported_at`.
   - **Chapter Grouping**: Highlights grouped under `## <Chapter>` headings with percentage markers and `**Note:**` callouts.
 
+![Highlights & Notes](images/web-highlights.png)
+
 ---
 
 ## Reading Statistics Dashboard
 
 Open the **Stats** tab to view aggregated reading statistics across all your Nimbus devices (KOReader + Web), powered by `recharts`:
 - Total reading time, session counts, and per-book breakdowns merged from `_sync/devices/*/sessions/YYYY-MM.json`.
+
+![Reading Statistics Dashboard](images/web-stats.png)
