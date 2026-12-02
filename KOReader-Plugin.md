@@ -27,8 +27,25 @@ Open **Nimbus** from KOReader's top menu (or set it as your Home Screen):
 - **Tabs (`On Device` / `Cloud`)**: Switch between books stored locally on your e-reader and books in your `/Nimbus/Books/` cloud library.
 - **Views (`Cover Grid` / `List`)**: Toggle between cover thumbnails and a compact metadata list.
 - **Search & Filters**: Search directly from the header bar and filter by status (`All`, downloaded, cloud-only, etc.).
-- **Book Actions**: Tap any book to view its Book Card — download from cloud, open in reader, upload a local book, link a local file to a cloud entry, or soft-delete from cloud.
+- **Book Actions**: Download from cloud, open in reader, upload a local book, link a local file to a cloud entry, or soft-delete from cloud. Long-press a book for its actions menu, which also sets the reading status and has **Select**, **Cut**, **Copy** and **Paste**.
 - **Auto-Download New Books (`auto_download_new_books`)**: Automatically download newly discovered cloud books to your `download_dir` during sync.
+
+<img src="images/koreader-book-menu.png" alt="KOReader Book Actions Menu" width="320" />
+
+---
+
+## Folders & Selection
+
+Both tabs show folders. Tap a folder to open it, and long-press it for its menu.
+
+| Folder Menu (`On Device`) | Selection | Paste |
+| :---: | :---: | :---: |
+| <img src="images/koreader-folder-menu.png" alt="KOReader Folder Menu" width="260" /> | <img src="images/koreader-selection.png" alt="KOReader Selection Mode" width="260" /> | <img src="images/koreader-paste.png" alt="KOReader Paste Bar" width="260" /> |
+
+- **On Device folder menu**: Select, cut, copy, paste or rename; offload the books that are in the cloud; make a folder inside; set it as your HOME folder or a folder shortcut; show it in Files; or delete it from the device. The new-folder icon above the grid creates a folder where you are.
+- **Cloud folder menu**: Select or rename the folder, **Download All** its books, or delete them from the cloud.
+- **Selection**: Choose **Select** from a book or folder menu, tap more items, then **Cut**, **Copy** or open **More**. A selection covers one folder level.
+- **Cut, Copy & Paste**: On the **On Device** tab, open the destination folder and tap **Paste here**.
 
 ---
 

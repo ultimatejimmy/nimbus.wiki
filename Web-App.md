@@ -8,6 +8,18 @@ The **Nimbus Web App** (`nimbus-web`) is a serverless React + TypeScript Progres
 
 ---
 
+## Folders & Bulk Actions
+
+The library is organized into folders, which your KOReader **Cloud** tab shows too. A book with no folder chosen is shown in a folder named after its series.
+
+- **Browse**: Click a folder to open it and use the path above the grid to go back. Searching or choosing a status filter looks through the whole library.
+- **New Folder**: Create a folder, then move books into it. An empty folder is kept only in this browser; it appears on your other devices once it holds a book.
+- **Move**: Click the move icon on a book or folder (or **Select** several, then **Move**), open the destination and choose **Paste here**. If a name is already taken, you can keep both, replace the book or skip it. Moving changes the catalog only; book files stay where they are in cloud storage.
+- **Rename & Delete**: Rename or delete a folder from its card. Deleting removes the books inside from Nimbus Cloud; local copies stay on your devices.
+- **Upload into a folder**: Books you upload or drag in while a folder is open are added to that folder.
+
+---
+
 ## Installing as a PWA
 
 For an app-like full-screen experience and reliable offline caching:
@@ -56,6 +68,6 @@ Open the **Highlights** tab to browse all active highlights and notes across you
 ## Reading Statistics Dashboard
 
 Open the **Stats** tab to view aggregated reading statistics across all your Nimbus devices (KOReader + Web), powered by `recharts`:
-- Total reading time, session counts, and per-book breakdowns merged from `_sync/devices/*/sessions/YYYY-MM.json`.
+- Total reading time, pages read, active days, books finished, daily reading minutes and average speed, merged from `_sync/devices/*/sessions/YYYY-MM.json`.
 
 ![Reading Statistics Dashboard](images/web-stats.png)
