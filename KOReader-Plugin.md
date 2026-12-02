@@ -34,7 +34,7 @@ Open **Nimbus** from KOReader's top menu (or set it as your Home Screen):
 
 ## Home Screen Mode
 
-Enable **Use as Home Screen** (`use_as_home_screen`) in Nimbus Settings to launch directly into your Nimbus Library when KOReader starts:
+Enable **Use Nimbus as Library** (`use_as_home_screen`) in Nimbus Settings to show your Nimbus Library in place of KOReader's file list. KOReader's **Start in** setting is left as you set it; choose the file browser there if you want to launch straight into the library.
 
 - Displays a clean, neutral library header with `[☰]` to access KOReader's native top menu.
 - Keeps your local and cloud books unified in one distraction-free landing view.
@@ -75,7 +75,7 @@ Enable **Use as Home Screen** (`use_as_home_screen`) in Nimbus Settings to launc
 | `sync_highlights` | `true` | Sync highlights and notes |
 | `sync_stats` | `true` | Export `statistics.sqlite3` reading sessions |
 | `import_remote_stats` | `false` | Merge remote device sessions into local stats |
-| `use_as_home_screen` | `false` | Replace KOReader's default startup screen with Nimbus Library |
+| `use_as_home_screen` | `false` | Show Nimbus Library instead of KOReader's file list |
 | `auto_download_new_books` | `true` | Download new cloud books automatically during sync |
 
 **Local Storage Paths** (under KOReader's data directory):
