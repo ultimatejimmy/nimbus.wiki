@@ -9,14 +9,16 @@ Click any question below to expand the answer.
 <details>
 <summary><strong>Does Nimbus store my books, logins, or reading data on any Nimbus server?</strong></summary>
 
-**No.** Nimbus has zero backend, relay, or telemetry servers. Every client (KOReader, Calibre, and the Web PWA) connects directly to your chosen cloud storage (**Google Drive**, **OneDrive**, **Dropbox**, or **WebDAV**).
+**No.** Nimbus has no library backend or analytics server. KOReader, Calibre, and the Web PWA transfer your books and reading data directly with your chosen cloud storage (**Google Drive**, **OneDrive**, **Dropbox**, or **WebDAV**).
+
+Google Drive and Dropbox use a small relay (`backup.ultimatejimmy.workers.dev`) only to sign you in and renew that sign-in. For Google Drive it stores nothing. For Dropbox it holds your tokens for up to five minutes at sign-in until Nimbus collects them, then deletes them. Your books and reading data never pass through it. OneDrive and WebDAV do not use it.
 
 </details>
 
 <details>
 <summary><strong>Where are my cloud logins and tokens stored?</strong></summary>
 
-All OAuth tokens and WebDAV credentials are stored **locally on each device**. They are never sent to a Nimbus server and are never uploaded to your `/Nimbus` cloud folder.
+All OAuth tokens and WebDAV credentials are stored **locally on each device** and are never uploaded to your `/Nimbus` cloud folder. Google Drive and Dropbox tokens also pass through the sign-in relay described above.
 
 | Client | Local Storage Location |
 | :--- | :--- |
@@ -83,7 +85,7 @@ Nimbus refreshes OAuth tokens automatically using your saved refresh token. If y
 
 **Fix:**
 - **In the Web App:** Use **Select to Merge** in the Library toolbar to merge duplicate entries into a single book.
-- **In KOReader:** Open the Book Card for the local file and link it to the existing cloud book (or remove the older copy).
+- **In KOReader:** There is no manual linking. Remove the older copy: open its Book Card and choose **Delete from Cloud**.
 
 </details>
 

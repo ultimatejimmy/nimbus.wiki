@@ -27,7 +27,7 @@ Open **Nimbus** from KOReader's top menu (or set it as your Home Screen):
 - **Tabs (`On Device` / `Cloud`)**: Switch between books stored locally on your e-reader and books in your `/Nimbus/Books/` cloud library.
 - **Views (`Cover Grid` / `List`)**: Toggle between cover thumbnails and a compact metadata list.
 - **Search & Filters**: Search directly from the header bar and filter by status (`All`, downloaded, cloud-only, etc.).
-- **Book Actions**: Download from cloud, open in reader, upload a local book, link a local file to a cloud entry, or soft-delete from cloud. Long-press a book for its actions menu, which also sets the reading status and has **Select**, **Cut**, **Copy** and **Paste**.
+- **Book Actions**: Download from cloud, open in reader, upload a local book, or soft-delete from cloud. Local files are matched to cloud books automatically. Long-press a book for its actions menu, which also sets the reading status and has **Select**, **Cut**, **Copy** and **Paste**.
 - **Auto-Download New Books (`auto_download_new_books`)**: Automatically download newly discovered cloud books to your `download_dir` during sync.
 
 <img src="images/koreader-book-menu.png" alt="KOReader Book Actions Menu" width="320" />

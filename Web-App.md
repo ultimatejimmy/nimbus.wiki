@@ -36,6 +36,17 @@ Click **Connect Cloud** (or open the **Settings** tab):
 
 ![Settings & Connected Devices](images/web-settings.png)
 
+### Privacy & Sign-In
+
+Nimbus has no account of its own and no analytics. Your sign-in tokens or WebDAV credentials are saved in your browser (`localStorage`), your offline library is kept in your browser (IndexedDB), and your books and reading data are transferred between your browser and your own cloud storage.
+
+Some connections pass through another server:
+- **Google Drive and Dropbox sign-in** uses a small relay at `backup.ultimatejimmy.workers.dev`. It is used only for authentication: signing you in and renewing that sign-in. For Google Drive it stores nothing. For Dropbox it holds your tokens for up to five minutes at sign-in until Nimbus collects them, then deletes them. Your books and reading data never pass through it.
+- **OneDrive** signs in directly with Microsoft.
+- **WebDAV with a CORS Proxy**: if you set one, your requests, including your username, password and files, pass through that proxy. Use only a proxy you trust.
+
+The app itself is served by GitHub Pages.
+
 ---
 
 ## Built-in Reader & Offline Mode

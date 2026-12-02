@@ -1,9 +1,9 @@
 # Cloud Providers
 
-Nimbus supports four cloud storage backends with full feature parity across KOReader, Calibre, and the Web App. No Nimbus servers ever sit between your device and your cloud storage.
+Nimbus supports four cloud storage backends with full feature parity across KOReader, Calibre, and the Web App. Your books and reading data go directly between your device and your cloud storage.
 
 > [!NOTE]
-> **Privacy & Local-Only Logins**: Your OAuth tokens and WebDAV credentials are stored **only locally** on your device (KOReader `settings/nimbus/`, Calibre's local plugin config, or browser `localStorage` in the Web App). They are never sent to any Nimbus server and are never written to your cloud sync folder.
+> **Privacy & Logins**: Your OAuth tokens and WebDAV credentials are stored on your device (KOReader `settings/nimbus/`, Calibre's local plugin config, or browser `localStorage` in the Web App) and are never written to your cloud sync folder. Google Drive and Dropbox use a small relay (`backup.ultimatejimmy.workers.dev`) only to sign you in and renew that sign-in. For Google Drive it stores nothing. For Dropbox it holds your tokens for up to five minutes at sign-in until Nimbus collects them, then deletes them. Your books and reading data never pass through it. OneDrive and WebDAV do not use it.
 
 ---
 
