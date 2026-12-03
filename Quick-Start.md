@@ -45,4 +45,4 @@ Choose whichever client you use most:
 1. Connect your second client (e.g., the Web App or another KOReader device) to the **same cloud provider** and **remote root** (`/Nimbus`).
 2. Trigger a **Sync** (or open the library). Your uploaded book and cover will appear automatically.
 3. Open the book on Device A, flip a few pages, and close it (or tap Sync).
-4. Open the same book on Device B — with **Auto-Jump to Latest Page** enabled, Device B will jump directly to your latest reading position.
+4. Open the same book on Device B — Device B will jump directly to your latest reading position.
