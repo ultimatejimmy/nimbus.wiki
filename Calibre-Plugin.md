@@ -6,7 +6,7 @@ The **Nimbus Calibre Companion Plugin** connects your desktop Calibre library di
 
 ## Installation
 
-1. Download `NimbusCalibre.zip` from [GitHub Releases](https://github.com/ultimatejimmy/nimbus/releases) (look for `calibre-*` releases).
+1. Download `NimbusCalibre.zip` from the [Calibre plugin releases](https://github.com/ultimatejimmy/nimbus/releases?q=calibre+prerelease%3Afalse&expanded=true) (the newest is at the top).
 2. In Calibre, open **Preferences → Plugins → Load plugin from file**.
 3. Select `NimbusCalibre.zip` and confirm.
 4. Restart Calibre.
