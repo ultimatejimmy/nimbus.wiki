@@ -49,6 +49,41 @@ Both tabs show folders. Tap a folder to open it, and long-press it for its menu.
 
 ---
 
+## Books Already on Your Device
+
+Nimbus links the books on your device to the same books in your cloud library, so they don't need to be downloaded again. Identical files are linked automatically.
+
+> [!NOTE]
+> The rest of this section needs version **26.12.4-beta4** or newer.
+
+A copy that isn't identical, such as one sent from Calibre, is also linked automatically. Nimbus tries these in order:
+
+1. Calibre's ID for the book, read from the `metadata.calibre` file Calibre leaves on your device
+2. ISBN
+3. Title and author (capitals, punctuation and "Last, First" order don't matter)
+
+It only links when exactly one cloud book matches. A different edition with the same title and author could be linked and share reading progress.
+
+If a book isn't linked, choose **Upload Books...** from the Nimbus menu and pick it. When Nimbus recognizes it as a book already in your cloud library, it links your copy instead of uploading another, although the message still says it was uploaded.
+
+### Matching Cloud Folders (`match_cloud_folders`)
+
+After a library sync, linked books move into the same folders they have in your cloud library, such as series folders. Reading progress and history move with them, and file names don't change.
+
+This is **on by default**, so the first sync after updating can move many books. Turn off **Match Cloud Folders** in Nimbus Settings to keep your own layout. Turning it off later doesn't move books back.
+
+A book stays where it is if:
+
+- it's open
+- you have more than one copy of it on the device
+- it's outside your book folders
+- the destination already has a file with the same name
+- it has no folder saved in the cloud library (for example, it's only grouped by series in the web app)
+
+If you move a book yourself after Nimbus has placed it, it stays there unless its cloud folder changes.
+
+---
+
 ## Home Screen Mode
 
 Enable **Use Nimbus as Library** (`use_as_home_screen`) in Nimbus Settings to show your Nimbus Library in place of KOReader's file list. KOReader's **Start in** setting is left as you set it; choose the file browser there if you want to launch straight into the library.
@@ -65,9 +100,28 @@ Enable **Use Nimbus as Library** (`use_as_home_screen`) in Nimbus Settings to sh
 - **On Book Close / Suspend (`auto_sync_close`)**: Pushes your updated reading position, highlights/notes (`sync_highlights`), and reading session.
 - **Non-Intrusive Errors**: Background hooks never interrupt your reading with blocking error popups; network issues are logged to KOReader's `crash.log`.
 
+### Highlights, Notes & Bookmarks (`sync_highlights`)
+Highlights, notes and page bookmarks made in KOReader are uploaded when you close a book, and other devices pick them up when they open it. Edits and deletions carry across, and so do highlight colors and styles.
+
+- Highlights you made earlier are uploaded during the next library sync, for books that are on the device.
+- The book must be in your Nimbus Cloud library.
+- In EPUBs, highlights made in the web app, or in a copy of the book where the text sits elsewhere, are found by their words. One is skipped if it's very short (under 8 letters) or Nimbus can't tell which occurrence was meant.
+- Web app highlights are not drawn in PDFs, and PDF highlights only carry between copies with the same page layout.
+
 ### Reading Statistics (`statistics.sqlite3`)
-- **Export (`sync_stats`)**: Reads your KOReader `statistics.sqlite3` sessions and pushes monthly shards to `_sync/devices/<device_slug>/sessions/YYYY-MM.json`.
-- **Import (`import_remote_stats`)**: Opt-in setting to merge reading sessions from other devices (such as the Web App or another e-reader) back into KOReader.
+
+> [!NOTE]
+> Reading from other devices needs version **26.12.4-beta2** or newer.
+
+- **Upload (`sync_stats`)**: Reads your KOReader `statistics.sqlite3` and pushes monthly shards to `_sync/devices/<device_slug>/sessions/YYYY-MM.json`.
+- **Add Reading From Other Devices (`import_remote_stats`)**: On by default. Adds reading from your other e-readers and the web app to KOReader's own statistics.
+
+Things to know about reading from other devices:
+
+- A book needs to have been opened on this device first. Its history arrives within a day of that.
+- Other e-readers need an up-to-date Nimbus plugin before their reading comes across.
+- Web app reading has no page-by-page detail, so which pages were read is estimated. The time is not.
+- Deleting statistics only affects the device you delete them on, and they are not added back.
 
 ---
 
@@ -89,10 +143,11 @@ Enable **Use Nimbus as Library** (`use_as_home_screen`) in Nimbus Settings to sh
 | `auto_sync_open` | `true` | Pull progress & highlights when opening a book |
 | `auto_sync_close` | `true` | Push progress & highlights when closing/suspending |
 | `sync_highlights` | `true` | Sync highlights and notes |
-| `sync_stats` | `true` | Export `statistics.sqlite3` reading sessions |
-| `import_remote_stats` | `false` | Merge remote device sessions into local stats |
+| `sync_stats` | `true` | Upload `statistics.sqlite3` reading sessions |
+| `import_remote_stats` | `true` | Add other devices' reading to KOReader's statistics |
 | `use_as_home_screen` | `false` | Show Nimbus Library instead of KOReader's file list |
 | `auto_download_new_books` | `true` | Download new cloud books automatically during sync |
+| `match_cloud_folders` | `true` | Move linked books into their cloud library folders |
 
 **Local Storage Paths** (under KOReader's data directory):
 - Settings & OAuth tokens: `settings/nimbus/`

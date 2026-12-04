@@ -40,7 +40,7 @@ flowchart LR
 | **Upload / Push Books** | Yes | Yes (batch + preferred formats) | Yes |
 | **Reading Progress Sync** | Yes (auto on open/close/suspend) | Pulls into custom columns | Yes (live + auto-sync) |
 | **Highlights & Notes** | Yes (bidirectional) | Pulls HTML into custom column | Yes (bidirectional) |
-| **Reading Statistics** | Yes (`statistics.sqlite3` export + optional import) | — | Yes (dashboard & charts) |
+| **Reading Statistics** | Yes (two-way with `statistics.sqlite3`) | — | Yes (dashboard & charts) |
 | **Offline Reading** | Yes (local downloads) | Local Calibre library | Yes (IndexedDB PWA cache) |
 | **Obsidian Markdown Export** | — | — | Yes (YAML frontmatter + chapters) |
 | **Multi-Account Support** | Single active provider (+ 1-tap `backup.koplugin` import) | Yes (multiple accounts, tags, identifiers) | Single active provider |
