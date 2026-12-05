@@ -11,6 +11,10 @@ The **Nimbus Calibre Companion Plugin** connects your desktop Calibre library di
 3. Select `NimbusCalibre.zip` and confirm.
 4. Restart Calibre.
 
+### Updates
+
+From version 26.12.7, Nimbus checks for a new plugin release when Calibre starts and asks whether to install it. It asks once per version; after that, choose **Install Plugin Update** from the Nimbus menu. Restart Calibre after installing. To turn the check off, untick **Check for plugin updates when Calibre starts** under **Calibre Integration** in the Nimbus settings.
+
 ---
 
 ## Connecting Cloud Accounts
