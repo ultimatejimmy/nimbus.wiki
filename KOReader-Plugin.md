@@ -68,9 +68,20 @@ If a book isn't linked, choose **Upload Books...** from the Nimbus menu and pick
 
 ### Matching Cloud Folders (`match_cloud_folders`)
 
-After a library sync, linked books move into the same folders they have in your cloud library, such as series folders. Reading progress and history move with them, and file names don't change.
+> [!NOTE]
+> Asking before moving needs version **26.12.5-beta** or newer.
 
-This is **on by default**, so the first sync after updating can move many books. Turn off **Match Cloud Folders** in Nimbus Settings to keep your own layout. Turning it off later doesn't move books back.
+After a library sync, Nimbus offers to move linked books into the same folders they have in your cloud library, such as series folders. It shows how many books would move and where, and nothing moves until you answer:
+
+- **Move** moves them now.
+- **Not now** leaves them, and doesn't ask about those books again unless their cloud folder changes.
+- **Always move** moves them, and moves later ones without asking. Turn off **Move Without Asking** in Nimbus Settings to be asked again.
+
+Closing the question without answering means you're asked again at a later sync. It never appears while a book is open.
+
+Reading progress, highlights, custom covers and history move with the books, and file names don't change. Folders the move leaves completely empty are removed; your book folder, HOME folder and folder shortcuts are kept. If a folder only has hidden files or leftover sidecar (`.sdr`) folders in it, Nimbus lists them and asks whether to **Remove** or **Keep** it, even with **Move Without Asking** on. If the list is too long for the question, **Show all** opens the whole thing. Anything else in a book's sidecar folder moves with the book. Turn off **Match Cloud Folders** to stop the offer. Turning it back on offers the books you turned down again.
+
+Betas 26.12.4-beta4 to beta8 move books without asking.
 
 A book stays where it is if:
 
@@ -108,6 +119,18 @@ Highlights, notes and page bookmarks made in KOReader are uploaded when you clos
 - In EPUBs, highlights made in the web app, or in a copy of the book where the text sits elsewhere, are found by their words. One is skipped if it's very short (under 8 letters) or Nimbus can't tell which occurrence was meant.
 - Web app highlights are not drawn in PDFs, and PDF highlights only carry between copies with the same page layout.
 
+### Ratings, Reviews, Covers & Book Details (`sync_book_info`)
+
+> [!NOTE]
+> Needs version **26.12.5-beta** or newer on each e-reader.
+
+Your star rating, review, custom cover and edited book details (title, authors, series, language, keywords and description) are shared between your e-readers. They're uploaded when you close a book, and other devices pick them up when they open it. If two devices change the same thing, the newer change wins.
+
+- The book must be in your Nimbus Cloud library.
+- Cover images over 5 MB are skipped.
+- Font, margin and other display settings are not shared, and the sidecar file itself is never uploaded.
+- The web app doesn't show these yet.
+
 ### Reading Statistics (`statistics.sqlite3`)
 
 > [!NOTE]
@@ -143,11 +166,13 @@ Things to know about reading from other devices:
 | `auto_sync_open` | `true` | Pull progress & highlights when opening a book |
 | `auto_sync_close` | `true` | Push progress & highlights when closing/suspending |
 | `sync_highlights` | `true` | Sync highlights and notes |
+| `sync_book_info` | `true` | Sync ratings, reviews, custom covers and book details |
 | `sync_stats` | `true` | Upload `statistics.sqlite3` reading sessions |
 | `import_remote_stats` | `true` | Add other devices' reading to KOReader's statistics |
 | `use_as_home_screen` | `false` | Show Nimbus Library instead of KOReader's file list |
 | `auto_download_new_books` | `true` | Download new cloud books automatically during sync |
-| `match_cloud_folders` | `true` | Move linked books into their cloud library folders |
+| `match_cloud_folders` | `true` | Offer to move linked books into their cloud library folders |
+| `match_cloud_folders_auto` | `false` | Move them without asking |
 
 **Local Storage Paths** (under KOReader's data directory):
 - Settings & OAuth tokens: `settings/nimbus/`
