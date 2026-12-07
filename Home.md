@@ -38,7 +38,7 @@ flowchart LR
 | :--- | :---: | :---: | :---: |
 | **Cloud Library Browser** | Yes (Cover Grid & List) | Push & Pull | Yes (Cover Grid & List) |
 | **Upload / Push Books** | Yes | Yes (batch + preferred formats) | Yes |
-| **[[Book Folders\|Book-Folders]]** (use books already in your cloud) | Yes | Not yet | Yes |
+| **[[Import books already in your cloud\|Importing-Books]]** | Yes | — | Yes |
 | **Reading Progress Sync** | Yes (auto on open/close/suspend) | Pulls into custom columns | Yes (live + auto-sync) |
 | **Highlights & Notes** | Yes (bidirectional) | Pulls HTML into custom column | Yes (bidirectional) |
 | **Reading Statistics** | Yes (two-way with `statistics.sqlite3`) | — | Yes (dashboard & charts) |

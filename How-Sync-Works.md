@@ -29,9 +29,9 @@ Under your configured remote root (default `/Nimbus`):
 
 ---
 
-## Books in Watched Folders
+## Imported Books
 
-A book from [[Book Folders|Book-Folders]] stays in your own folder. Its catalog entry records where (`source_path`, from the top of your cloud storage), and `Books/` only holds its cover and details. The watched folders are listed in `_sync/sources.json`, and `_sync/sources_index.json` remembers which files were already read.
+Books brought in with [[Importing Books|Importing-Books]] are ordinary books in `Books/`. Their catalog entry also records `imported_from`, the original file's path from the top of your cloud storage, so a later import of the same folder skips them.
 
 ---
 

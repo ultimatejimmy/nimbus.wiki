@@ -39,10 +39,13 @@ All OAuth tokens and WebDAV credentials are stored **locally on each device** an
 
 ---
 
-## Book Folders
+## Importing Books
 
 ### Can I use books that are already in my cloud storage?
-Yes, on OneDrive, WebDAV and Dropbox. See [[Book Folders|Book-Folders]].
+Yes, on OneDrive, WebDAV and Dropbox: the web app can import them once. See [[Importing Books|Importing-Books]].
+
+### Does importing change my original folder?
+No. Books are copied into your Nimbus folder, and the original folder is only read. The copies do use extra cloud storage, about as much as the books.
 
 ### Why can't Google Drive do this?
 Nimbus only asks Google for access to files it created, so books you added yourself are invisible to it. Upload them through Nimbus instead.
@@ -50,8 +53,8 @@ Nimbus only asks Google for access to files it created, so books you added yours
 ### Why can't I see my Dropbox folders?
 Nimbus can only see its own folder under `Apps`. Move your books inside it, beside the `Nimbus` folder.
 
-### A book from my folder will not download
-Check that the device runs a version with Book Folders, and that the file is still there. Then choose **Scan now**.
+### I added books to the folder after importing
+Import the folder again. Books already imported are skipped.
 
 ---
 

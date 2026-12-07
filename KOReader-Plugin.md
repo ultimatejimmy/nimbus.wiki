@@ -51,7 +51,7 @@ Both tabs show folders. Tap a folder to open it, and long-press it for its menu.
 
 ## Books Already in Your Cloud
 
-Point Nimbus at a folder of books in your cloud storage under **Settings → Cloud Storage → Books in Your Cloud**. See [[Book Folders|Book-Folders]].
+Books that are already in your cloud storage, such as a Calibre library, can be imported once: **⋯ → Import from Cloud Folder...** in the library, or **Settings → Cloud Storage → Import Books from Your Cloud**. Each book is copied into your Nimbus folder, which uses extra cloud storage; the original folder is never changed. For large libraries the screen also shows a QR code for the faster web app. See [[Importing Books|Importing-Books]].
 
 ---
 
