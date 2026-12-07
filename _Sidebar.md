@@ -9,6 +9,7 @@
 * [[Web App (PWA)|Web-App]]
 
 ### Guides & Workflows
+* [[Book Folders|Book-Folders]]
 * [[KOSync & Sink Bridge|KOSync-Bridge]]
 * [[Calibre Custom Columns|Calibre-Custom-Columns]]
 * [[Migration & Backup Import|Migration-and-Backup-Import]]

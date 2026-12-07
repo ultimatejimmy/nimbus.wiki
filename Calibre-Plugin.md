@@ -50,6 +50,12 @@ You can push selected books from Calibre via:
 
 ---
 
+## Books from Book Folders
+
+Calibre cannot add or scan [[Book Folders|Book-Folders]] yet. When you push a book that lives in one, the file stays where it is if it is the same file. If your Calibre copy is different, it is uploaded to Nimbus and used from then on.
+
+---
+
 ## Pulling Progress & Highlights
 
 Click **Nimbus → Pull progress & highlights from Nimbus Cloud**:

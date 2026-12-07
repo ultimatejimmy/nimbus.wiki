@@ -29,6 +29,12 @@ Under your configured remote root (default `/Nimbus`):
 
 ---
 
+## Books in Watched Folders
+
+A book from [[Book Folders|Book-Folders]] stays in your own folder. Its catalog entry records where (`source_path`, from the top of your cloud storage), and `Books/` only holds its cover and details. The watched folders are listed in `_sync/sources.json`, and `_sync/sources_index.json` remembers which files were already read.
+
+---
+
 ## Zero-Collision Write-Ownership Invariant
 
 ```mermaid

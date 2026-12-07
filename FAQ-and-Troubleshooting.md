@@ -39,6 +39,22 @@ All OAuth tokens and WebDAV credentials are stored **locally on each device** an
 
 ---
 
+## Book Folders
+
+### Can I use books that are already in my cloud storage?
+Yes, on OneDrive, WebDAV and Dropbox. See [[Book Folders|Book-Folders]].
+
+### Why can't Google Drive do this?
+Nimbus only asks Google for access to files it created, so books you added yourself are invisible to it. Upload them through Nimbus instead.
+
+### Why can't I see my Dropbox folders?
+Nimbus can only see its own folder under `Apps`. Move your books inside it, beside the `Nimbus` folder.
+
+### A book from my folder will not download
+Check that the device runs a version with Book Folders, and that the file is still there. Then choose **Scan now**.
+
+---
+
 ## Cloud & Authentication
 
 <details>

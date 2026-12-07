@@ -14,9 +14,15 @@ The library is organized into folders, which your KOReader **Cloud** tab shows t
 
 - **Browse**: Click a folder to open it and use the path above the grid to go back. Searching or choosing a status filter looks through the whole library.
 - **New Folder**: Create a folder, then move books into it. An empty folder is kept only in this browser; it appears on your other devices once it holds a book.
-- **Move**: Click the move icon on a book or folder (or **Select** several, then **Move**), open the destination and choose **Paste here**. If a name is already taken, you can keep both, replace the book or skip it. Moving changes the catalog only; book files stay where they are in cloud storage.
-- **Rename & Delete**: Rename or delete a folder from its card. Deleting removes the books inside from Nimbus Cloud; local copies stay on your devices.
+- **Move**: Click the move icon on a book or folder (or **Select** several, then **Move**), open the destination and choose **Paste here**. If a name is already taken, you can keep both, replace the book or skip it. Moving changes the catalog only; book files stay where they are in cloud storage. Books from [[Book Folders|Book-Folders]] keep their file names.
+- **Rename & Delete**: Rename or delete a folder from its card. Deleting removes the books inside from Nimbus Cloud; local copies stay on your devices. For books from [[Book Folders|Book-Folders]] you choose whether the original files are deleted too.
 - **Upload into a folder**: Books you upload or drag in while a folder is open are added to that folder.
+
+---
+
+## Book Folders
+
+Use books that are already in your cloud storage: **Settings → Books in Your Cloud**. See [[Book Folders|Book-Folders]].
 
 ---
 

@@ -28,7 +28,7 @@ Open **Nimbus** from KOReader's top menu (or set it as your Home Screen):
 - **Views (`Cover Grid` / `List`)**: Toggle between cover thumbnails and a compact metadata list.
 - **Search & Filters**: Search directly from the header bar and filter by status (`All`, downloaded, cloud-only, etc.).
 - **Book Actions**: Download from cloud, open in reader, upload a local book, or soft-delete from cloud. Local files are matched to cloud books automatically. Long-press a book for its actions menu, which also sets the reading status and has **Select**, **Cut**, **Copy** and **Paste**.
-- **Auto-Download New Books (`auto_download_new_books`)**: Automatically download newly discovered cloud books to your `download_dir` during sync.
+- **Downloads**: Books download when you choose them. Nothing is downloaded automatically.
 
 <img src="images/koreader-book-menu.png" alt="KOReader Book Actions Menu" width="320" />
 
@@ -46,6 +46,12 @@ Both tabs show folders. Tap a folder to open it, and long-press it for its menu.
 - **Cloud folder menu**: Select or rename the folder, **Download All** its books, or delete them from the cloud.
 - **Selection**: Choose **Select** from a book or folder menu, tap more items, then **Cut**, **Copy** or open **More**. A selection covers one folder level.
 - **Cut, Copy & Paste**: On the **On Device** tab, open the destination folder and tap **Paste here**.
+
+---
+
+## Books Already in Your Cloud
+
+Point Nimbus at a folder of books in your cloud storage under **Settings → Cloud Storage → Books in Your Cloud**. See [[Book Folders|Book-Folders]].
 
 ---
 
@@ -170,7 +176,6 @@ Things to know about reading from other devices:
 | `sync_stats` | `true` | Upload `statistics.sqlite3` reading sessions |
 | `import_remote_stats` | `true` | Add other devices' reading to KOReader's statistics |
 | `use_as_home_screen` | `false` | Show Nimbus Library instead of KOReader's file list |
-| `auto_download_new_books` | `true` | Download new cloud books automatically during sync |
 | `match_cloud_folders` | `true` | Offer to move linked books into their cloud library folders |
 | `match_cloud_folders_auto` | `false` | Move them without asking |
 
