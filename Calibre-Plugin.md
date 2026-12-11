@@ -50,6 +50,17 @@ You can push selected books from Calibre via:
 
 ---
 
+## Seeing Which Books Are in Nimbus
+
+From version 26.12.10, books that are in Nimbus show a small Nimbus icon on their cover in cover view. An **In Nimbus** column lists which accounts each book is in, and you can filter by it in the Tag browser.
+
+- After installing or updating, restart Calibre twice: the first start creates the column, and Calibre shows it after the next restart.
+- Sending a book marks it right away.
+- **Sync Progress & Highlights** checks all your accounts. A book deleted from the cloud loses its mark, and a book already in the cloud that came from this library is linked and marked.
+- To turn it off, untick **Show a Nimbus icon on the covers of books that are in Nimbus** under **Calibre Integration** in the Nimbus settings.
+
+---
+
 ## Pulling Progress & Highlights
 
 Click **Nimbus → Pull progress & highlights from Nimbus Cloud**:
