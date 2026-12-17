@@ -34,6 +34,21 @@ Open **Nimbus** from KOReader's top menu (or set it as your Home Screen):
 
 ---
 
+## Multiple Accounts
+
+> [!NOTE]
+> Needs version **26.12.16** or newer.
+
+<img src="images/koreader-accounts.png" alt="KOReader Account Switcher" width="320" />
+
+- **Add accounts** under **Settings → Accounts**: as many clouds as you like, including two from the same provider. Give each one a nickname.
+- **Switch** from the account name at the top of the **Cloud** tab, next to *All Books*. It only shows once you have two or more accounts.
+- **Books on your device aren't tied to one account.** A book that is in more than one of your clouds syncs its progress, highlights, ratings and reading time to each of them.
+- **Nicknames follow you.** The nickname is also saved in the cloud folder, so another device suggests it when you add that account there.
+- To add a second account from the same provider, switch accounts on the provider's sign-in page or use a private window. Otherwise it may sign you in to the first one again.
+
+---
+
 ## Folders & Selection
 
 Both tabs show folders. Tap a folder to open it, and long-press it for its menu.
@@ -51,7 +66,7 @@ Both tabs show folders. Tap a folder to open it, and long-press it for its menu.
 
 ## Books Already in Your Cloud
 
-Books that are already in your cloud storage, such as a Calibre library, can be imported once: **⋯ → Import from Cloud Folder...** in the library, or **Settings → Cloud Storage → Import Books from Your Cloud**. Each book is copied into your Nimbus folder, which uses extra cloud storage; the original folder is never changed. For large libraries the screen also shows a QR code for the faster web app. See [[Importing Books|Importing-Books]].
+Books that are already in your cloud storage, such as a Calibre library, can be imported once: **⋯ → Import from Cloud Folder...** in the library, or **Settings → Accounts → Import Books from Your Cloud**. Each book is copied into your Nimbus folder, which uses extra cloud storage; the original folder is never changed. For large libraries the screen also shows a QR code for the faster web app. See [[Importing Books|Importing-Books]].
 
 ---
 

@@ -36,7 +36,7 @@ When you use the web app, make sure it is signed in to the **same cloud account*
 
 ### In KOReader
 
-1. In the Nimbus library, tap **⋯ → Import from Cloud Folder...** (also in **Settings → Cloud Storage**), and choose **Choose a folder**. An empty Cloud tab has an **Import from Cloud Folder** button too, and Nimbus offers the import once after you connect a cloud account.
+1. In the Nimbus library, tap **⋯ → Import from Cloud Folder...** (also in **Settings → Accounts**), and choose **Choose a folder**. An empty Cloud tab has an **Import from Cloud Folder** button too, and Nimbus offers the import once after you connect a cloud account.
 2. Go into the folder that holds your books and choose **Import from here**.
 3. Check the number of books and the storage they will use, then choose **Import**.
 4. Keep the device awake and connected until it finishes. **Stop** ends it after the books in progress; import again to carry on.

@@ -87,9 +87,9 @@ Nimbus refreshes OAuth tokens automatically using your saved refresh token. If y
 
 | Client | How to Reconnect |
 | :--- | :--- |
-| **KOReader** | Open **Nimbus → Settings → Cloud Storage → Disconnect**, then sign in again |
+| **KOReader** | Open **Nimbus → Settings → Accounts**, tap the gear next to the account, and choose **Sign In Again** |
 | **Calibre** | Open **Nimbus → Manage Nimbus Cloud accounts…**, edit the account, and click **Sign In with Browser** |
-| **Web App** | Open **Settings** (or **Connect Cloud**) and reconnect your provider |
+| **Web App** | Open **Settings → Accounts** and click **Sign in again** on the account |
 
 </details>
 

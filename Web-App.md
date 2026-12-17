@@ -42,6 +42,12 @@ Click **Connect Cloud** (or open the **Settings** tab):
 
 ![Settings & Connected Devices](images/web-settings.png)
 
+### Multiple Accounts
+
+Add more accounts with **Add Account** under **Settings → Accounts**, or from the account menu beside the **Cloud Library** heading, which is also where you switch between them. Each account has its own nickname, and the nickname is shared with your other devices through the cloud folder.
+
+![Account menu in the web app](images/web-accounts.png)
+
 ### Privacy & Sign-In
 
 Nimbus has no account of its own and no analytics. Your sign-in tokens or WebDAV credentials are saved in your browser (`localStorage`), your offline library is kept in your browser (IndexedDB), and your books and reading data are transferred between your browser and your own cloud storage.
