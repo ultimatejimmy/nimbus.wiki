@@ -28,9 +28,33 @@ Bring in a folder of books that is already in your cloud storage, such as a Cali
 
 ## Installing as a PWA
 
-For an app-like full-screen experience and reliable offline caching:
-- **Chrome / Edge (Desktop & Android)**: Click the **Install** icon in the address bar (or menu → *Install Nimbus*).
-- **Safari (iOS / iPadOS)**: Tap **Share → Add to Home Screen**.
+You can install the web app on your phone, tablet or computer. It gets its own Nimbus icon, opens full screen without the browser's address bar, and keeps working offline. It's still the same web app, so there's nothing to download from an app store, and it updates itself whenever a new version is out.
+
+Open [https://ultimatejimmy.github.io/nimbus/](https://ultimatejimmy.github.io/nimbus/) in your browser first, then follow the steps for your device.
+
+### Android
+
+- **Chrome**: Tap the **⋮** menu, then **Add to Home screen** → **Install**. (Chrome may also show an *Install Nimbus* banner at the bottom of the page.)
+- **Firefox**: Tap the **⋮** menu, then **Add to Home screen** (on some versions it's **Install**).
+- **Samsung Internet**: Tap the **≡** menu, then **Add page to** → **Home screen**.
+- **Edge**: Tap the **⋯** menu, then **Add to phone**.
+
+### iPhone & iPad
+
+- **Safari**: Tap the **Share** button, scroll down and tap **Add to Home Screen**, then **Add**.
+- **Chrome, Firefox, Edge and others**: On iOS 16.4 or newer, tap the **Share** button (in Chrome it's in the address bar, in Firefox it's in the **≡** menu) and choose **Add to Home Screen**.
+
+> **Note:** On iPhone and iPad, the installed app keeps its data apart from the browser. Connect your cloud storage again inside the installed app, and download books there to read them offline.
+
+### Windows, Mac & Linux
+
+- **Chrome / Edge**: Click the **Install** icon at the right of the address bar, or open the menu and choose **Install Nimbus** (Edge: **Apps → Install this site as an app**).
+- **Safari (macOS Sonoma or newer)**: Choose **File → Add to Dock**.
+- **Firefox**: Desktop Firefox doesn't install web apps. Use the web app in a normal tab, or install it from Chrome or Edge.
+
+### Removing it
+
+Remove it like any other app: long-press the icon and choose **Remove** or **Uninstall** on a phone, or uninstall it from the app's own menu on a computer.
 
 ---
 
