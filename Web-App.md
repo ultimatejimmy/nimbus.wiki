@@ -14,18 +14,34 @@ Home opens first and gathers your reading in one place: the book you left off in
 
 Click **Customize** to make it yours, or press and hold a module to go straight to its options:
 - **Add, move and remove modules**: Drag a module by its handle, or use the arrow keys.
-- **Style**: Every module has a quiet *Classic* design and a colorful *Bold* one. The *Mixed*, *Classic* and *Bold* themes set them all at once.
-- **Color and size**: Pick a color, or have it match the cover of the book you're reading. Small modules sit side by side on a phone.
+- **Style**: Every module has a *Classic* design and a *Bold* one. Set them one at a time, or all at once with a theme.
+- **Color and size**: Pick a color for a Bold module, or have it match the cover of the book you're reading. Small modules sit side by side on a phone.
 
 Your layout syncs to your other browsers through your cloud folder.
 
 ![Customizing the Home screen](images/web-home-customize.png)
 
-| Every module in Bold | On a phone |
-| :---: | :---: |
-| <img src="images/web-home-bold.png" alt="Home screen in the Bold theme" width="560" /> | <img src="images/web-phone-home.png" alt="Home screen on a phone" width="220" /> |
+### Themes
 
-Modules you can add:
+A theme sets the style and color of every module at once. Your modules, their order and their sizes stay as they are, and you can still change any of them afterwards.
+
+- **Mixed**: Some modules in Classic and some in Bold. This is the default, shown at the top of this page.
+- **Classic**: Quiet cards that read like pages from a reading journal, with lists, small charts and a calendar of the days you've read.
+- **Bold**: Every module in full color, with big numbers and pictures.
+
+The same modules in both:
+
+| Classic | Bold |
+| :---: | :---: |
+| <img src="images/web-home-classic.png" alt="Home screen in the Classic theme" width="440" /> | <img src="images/web-home-bold.png" alt="Home screen in the Bold theme" width="440" /> |
+
+All of them work in light and dark mode, and on a phone:
+
+<img src="images/web-phone-home.png" alt="Home screen on a phone" width="240" />
+
+### Modules
+
+You can add any of these:
 
 | Module | What it shows |
 | :--- | :--- |
