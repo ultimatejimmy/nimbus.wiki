@@ -4,11 +4,49 @@ The **Nimbus Web App** (`nimbus-web`) is a serverless React + TypeScript Progres
 
 **Live URL:** [https://ultimatejimmy.github.io/nimbus/](https://ultimatejimmy.github.io/nimbus/)
 
-![Nimbus Web App — Cloud Library](images/web-library-dark.png)
+![Nimbus Web App — Home](images/web-home.png)
+
+---
+
+## Home
+
+Home opens first and gathers your reading in one place: the book you left off in, today's minutes, your week, your streak, the next book in a series and more. Click a module to open the full page behind it.
+
+Click **Customize** to make it yours, or press and hold a module to go straight to its options:
+- **Add, move and remove modules**: Drag a module by its handle, or use the arrow keys.
+- **Style**: Every module has a quiet *Classic* design and a colorful *Bold* one. The *Mixed*, *Classic* and *Bold* themes set them all at once.
+- **Color and size**: Pick a color, or have it match the cover of the book you're reading. Small modules sit side by side on a phone.
+
+Your layout syncs to your other browsers through your cloud folder.
+
+![Customizing the Home screen](images/web-home-customize.png)
+
+| Every module in Bold | On a phone |
+| :---: | :---: |
+| <img src="images/web-home-bold.png" alt="Home screen in the Bold theme" width="560" /> | <img src="images/web-phone-home.png" alt="Home screen on a phone" width="220" /> |
+
+Modules you can add:
+
+| Module | What it shows |
+| :--- | :--- |
+| Continue reading | Pick up where you left off |
+| Today | Minutes read against your daily goal |
+| Your week | Minutes read over the last seven days |
+| Quote of the day | A famous line, one of your highlights, or both |
+| Next in series | The next book in a series you read |
+| Recently added | The newest books in your library |
+| Streak | Days in a row you have read |
+| Books this year | Finished books against your goal |
+| Who's who | Characters so far, for books with X-Ray data |
+| Finish tonight | Books you can end in the time you have |
+| When you read | Your best hours of the day |
+| A folder | Any library folder as its own row |
 
 ---
 
 ## Folders & Bulk Actions
+
+![Cloud Library in the web app](images/web-library-dark.png)
 
 The library is organized into folders, which your KOReader **Cloud** tab shows too. A book with no folder chosen is shown in a folder named after its series.
 
@@ -17,6 +55,19 @@ The library is organized into folders, which your KOReader **Cloud** tab shows t
 - **Move**: Click the move icon on a book or folder (or **Select** several, then **Move**), open the destination and choose **Paste here**. If a name is already taken, you can keep both, replace the book or skip it. Moving changes the catalog only; book files stay where they are in cloud storage.
 - **Rename & Delete**: Rename or delete a folder from its card. Deleting removes the books inside from Nimbus Cloud; local copies stay on your devices.
 - **Upload into a folder**: Books you upload or drag in while a folder is open are added to that folder.
+
+---
+
+## Editing Book Details & Covers
+
+Click the pencil on a book to change its title, authors, series, tags, description and more. To change several books at once, use **Select** first.
+
+- **Find Details** looks the book up on Open Library, and on Apple Books if you turn it on.
+- **Find Cover** shows covers to choose from. Apple Books and Amazon are optional extra sources.
+
+Changes are saved in your Nimbus library. The book file itself is never edited. To see them on KOReader and in Calibre, use 26.12.23-beta or newer of the KOReader plugin and 26.12.23 or newer of the Calibre plugin.
+
+![Edit Details in the web app](images/web-edit-details.png)
 
 ---
 
@@ -90,8 +141,26 @@ The app itself is served by GitHub Pages.
 ![Built-in EPUB Reader](images/web-reader.png)
 
 ### Supported Engines
-- **EPUB / Reflowable**: Powered by `foliate-js` with pagination, TOC navigation, theme support (Light/Dark), and CFI-based position tracking.
+- **EPUB / Reflowable**: Powered by `foliate-js` with pagination, TOC navigation, themes, and CFI-based position tracking.
 - **PDF**: Powered by `pdf.js` with page-based position tracking.
+
+### Reading Tools
+Tap the top or middle of the page to show the controls, and the sides to turn the page.
+- **Look**: Five fonts (Literata, Source Serif, Inter, Atkinson Hyperlegible and OpenDyslexic) besides the book's own, plus themes, margins, spacing, alignment and hyphenation.
+- **Search** the whole book, and jump back to where you were afterwards.
+- **Bookmarks** sync with KOReader.
+- **Look up** a selected word, and open footnotes without leaving the page.
+- **Time left** in the chapter and the book, based on your own reading speed.
+- **X-Ray**: If you use the X-Ray plugin in KOReader, its characters, places and terms show up here too, only up to where you are. Needs Nimbus for KOReader 26.12.21-beta or newer.
+
+### Reading Aloud
+Tap the headphones to have a book read to you, with each sentence highlighted as it goes. While it reads, tapping the page only shows or hides the controls.
+
+Tap **1× · Voice** to change the speed or the voice. Besides the voices on your device, you can download eight natural English voices. They're free and work offline, and the text never leaves your device. **Medium** (45 MB) sounds better; **Small** (28 MB) suits slower phones. Voices marked *Online* are run by your browser's maker, which receives the text being read. Reading aloud isn't available for PDFs.
+
+| Reading along | Speed and voices |
+| :---: | :---: |
+| <img src="images/web-phone-listen.png" alt="A sentence highlighted while it is read aloud" width="260" /> | <img src="images/web-phone-voices.png" alt="Speed and voice panel" width="260" /> |
 
 ### Offline Reading (IndexedDB)
 The Web App stores your catalog, covers, merged progress, highlights, reading sessions, and downloaded book blobs locally in **IndexedDB** (via Dexie):

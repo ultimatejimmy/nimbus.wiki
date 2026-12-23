@@ -6,7 +6,7 @@ Instead of running a VPS, database, or third-party sync server, Nimbus uses your
 
 ### Web App (PWA)
 
-![Web App Cloud Library](images/web-library-dark.png)
+![Web App Home screen](images/web-home.png)
 
 ### KOReader Plugin (E-Ink)
 
